@@ -1,6 +1,6 @@
 export default function Footer() {
   return (
-    <footer className="mt-auto border-t border-emerald-200/70 bg-gradient-to-r from-emerald-50/90 via-white/90 to-blue-50/90 px-4 py-6 text-center text-sm backdrop-blur-xl">
+    <footer className="site-header mt-auto border-t border-emerald-200/70 bg-gradient-to-r from-emerald-50/90 via-white/90 to-blue-50/90 px-4 py-6 text-center text-sm backdrop-blur-xl">
 
       <p className="font-bold text-blue-950">
         © {new Date().getFullYear()} Monday Ogedengbe

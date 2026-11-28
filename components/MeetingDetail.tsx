@@ -289,6 +289,7 @@ export default function MeetingDetail({
 
       {/* Print-specific styles */}
       <style jsx global>{`
+        
         @media print {
           @page {
             size: A4;
@@ -302,22 +303,44 @@ export default function MeetingDetail({
             print-color-adjust: exact;
           }
 
+          /* Hide the website navigation and global footer */
+          .site-header,
+          .site-footer {
+            display: none !important;
+          }
+
+          /* Keep the meeting programme visible */
+          main {
+            min-height: auto !important;
+            padding: 0 !important;
+            background: white !important;
+            overflow: visible !important;
+          }
+
           article {
             break-inside: auto;
+            overflow: visible !important;
+            border: none !important;
+            border-radius: 0 !important;
+            box-shadow: none !important;
           }
 
           section {
             break-inside: avoid;
           }
 
-          footer {
+          /* Preserve the Sunday Schedule footer */
+          article > footer {
+            display: block !important;
             break-inside: avoid;
           }
 
-          .print\\:hidden {
+          /* Hide the print button */
+          .print\:hidden {
             display: none !important;
           }
         }
+
       `}</style>
 
     </main>

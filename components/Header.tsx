@@ -5,7 +5,7 @@ export default async function Header() {
   const session = await auth();
 
   return (
-    <header className="relative border-b border-emerald-400/20 bg-gradient-to-r from-blue-950 via-blue-900 to-emerald-950 px-4 py-4 shadow-lg shadow-blue-950/10 backdrop-blur-xl">
+    <header className="site-header relative border-b border-emerald-400/20 bg-gradient-to-r from-blue-950 via-blue-900 to-emerald-950 px-4 py-4 shadow-lg shadow-blue-950/10 backdrop-blur-xl">
       
       {/* Emerald accent */}
       <div className="absolute bottom-0 left-0 h-1 w-full bg-gradient-to-r from-emerald-400 via-emerald-300 to-transparent" />
